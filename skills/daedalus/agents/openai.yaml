@@ -1,0 +1,4 @@
+interface:
+  display_name: "Daedalus"
+  short_description: "Design alternatives around failed I/O contracts"
+  default_prompt: "Use $daedalus to find the first failed handoff, propose a better architecture and challenge it with a counterexample."
